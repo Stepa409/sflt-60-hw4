@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Tue Dec  1 11:14:30 2026 as: nmap -sS -Pn -n --reason -p 21,80,65000 -oA /tmp/netology-13-01/results/nmap/syn 192.0.2.2
+Host: 192.0.2.2 ()	Status: Up
+Host: 192.0.2.2 ()	Ports: 21/open/tcp//ftp///, 80/open/tcp//http///, 65000/closed/tcp/////
+# Nmap done at Tue Dec  1 11:14:30 2026 -- 1 IP address (1 host up) scanned in 0.08 seconds

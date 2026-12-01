@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Tue Dec  1 11:15:25 2026 as: nmap -sU -Pn -n --reason -p 53,69,111,137,138,161,2049,65000 -oA /tmp/netology-13-01/results/nmap/udp 192.0.2.2
+Host: 192.0.2.2 ()	Status: Up
+Host: 192.0.2.2 ()	Ports: 53/open/udp//domain///, 69/open|filtered/udp//tftp///, 111/open/udp//rpcbind///, 137/open/udp//netbios-ns///, 138/open|filtered/udp//netbios-dgm///, 161/closed/udp//snmp///, 2049/open/udp//nfs///, 65000/closed/udp/////
+# Nmap done at Tue Dec  1 11:15:26 2026 -- 1 IP address (1 host up) scanned in 1.32 seconds

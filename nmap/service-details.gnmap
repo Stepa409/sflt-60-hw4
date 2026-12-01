@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Tue Dec  1 11:08:31 2026 as: nmap -sV --version-light -Pn -n -p111,139,445,2049,6667,6697,8009,8180,32885,38086,41511,51037 --script rpcinfo,smb-os-discovery,irc-info -oA /tmp/netology-13-01/results/nmap/service-details 192.0.2.2
+Host: 192.0.2.2 ()	Status: Up
+Host: 192.0.2.2 ()	Ports: 111/open/tcp//rpcbind//2 (RPC #100000)/, 139/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 445/open/tcp//netbios-ssn//Samba smbd 3.0.20-Debian (workgroup: WORKGROUP)/, 2049/open/tcp//nfs//2-4 (RPC #100003)/, 6667/open/tcp//irc//UnrealIRCd/, 6697/open/tcp//irc//UnrealIRCd/, 8009/open/tcp//ajp13?///, 8180/open/tcp/////, 32885/open/tcp//nlockmgr//1-4 (RPC #100021)/, 38086/open/tcp//status//1 (RPC #100024)/, 41511/open/tcp//mountd//1-3 (RPC #100005)/, 51037/open/tcp/////
+# Nmap done at Tue Dec  1 11:09:21 2026 -- 1 IP address (1 host up) scanned in 49.39 seconds

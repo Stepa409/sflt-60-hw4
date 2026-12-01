@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Tue Dec  1 11:14:48 2026 as: nmap -sF -Pn -n -&#45;reason -p 21,80,65000 -oA /tmp/netology-13-01/results/nmap/fin 192.0.2.2 -->
+<nmaprun scanner="nmap" args="nmap -sF -Pn -n -&#45;reason -p 21,80,65000 -oA /tmp/netology-13-01/results/nmap/fin 192.0.2.2" start="1796112888" startstr="Tue Dec  1 11:14:48 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="fin" protocol="tcp" numservices="3" services="21,80,65000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.0.2.2" addrtype="ipv4"/>
+<address addr="52:54:00:13:01:02" addrtype="mac" vendor="QEMU virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796112888" endtime="1796112890"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.0.2.2" addrtype="ipv4"/>
+<address addr="52:54:00:13:01:02" addrtype="mac" vendor="QEMU virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="21"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="65000"><state state="closed" reason="reset" reason_ttl="64"/></port>
+</ports>
+<times srtt="204" rttvar="3784" to="100000"/>
+</host>
+<runstats><finished time="1796112890" timestr="Tue Dec  1 11:14:50 2026" summary="Nmap done at Tue Dec  1 11:14:50 2026; 1 IP address (1 host up) scanned in 1.26 seconds" elapsed="1.26" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

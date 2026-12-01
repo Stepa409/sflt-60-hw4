@@ -1,0 +1,16 @@
+# Nmap 7.94SVN scan initiated Tue Dec  1 11:15:25 2026 as: nmap -sU -Pn -n --reason -p 53,69,111,137,138,161,2049,65000 -oA /tmp/netology-13-01/results/nmap/udp 192.0.2.2
+Nmap scan report for 192.0.2.2
+Host is up, received arp-response (0.0016s latency).
+
+PORT      STATE         SERVICE     REASON
+53/udp    open          domain      udp-response ttl 64
+69/udp    open|filtered tftp        no-response
+111/udp   open          rpcbind     udp-response ttl 64
+137/udp   open          netbios-ns  udp-response ttl 64
+138/udp   open|filtered netbios-dgm no-response
+161/udp   closed        snmp        port-unreach ttl 64
+2049/udp  open          nfs         udp-response ttl 64
+65000/udp closed        unknown     port-unreach ttl 64
+MAC Address: 52:54:00:13:01:02 (QEMU virtual NIC)
+
+# Nmap done at Tue Dec  1 11:15:26 2026 -- 1 IP address (1 host up) scanned in 1.32 seconds
